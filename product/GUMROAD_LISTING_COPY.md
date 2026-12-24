@@ -6,7 +6,7 @@ Freelance Proposal Starter Pack — 50 Templates + 10 Client Emails
 
 ## Price
 
-US$5
+US$10
 
 ## Short description
 
@@ -33,7 +33,7 @@ This is for independent freelancers who want a faster, clearer way to present sc
 ## Upload and publish checklist
 
 1. Create a Gumroad account and select **New product → Digital product**.
-2. Use the title, $5 price, and description above.
+2. Use the title, $10 price, and description above.
 3. Upload `Freelance-Proposal-Starter-Pack.md` from this folder.
 4. Add a simple cover image (a screenshot of the pack document is enough for launch).
 5. Publish, then copy the product link.
@@ -41,5 +41,5 @@ This is for independent freelancers who want a faster, clearer way to present sc
 
 ## Launch post
 
-Freelancers: I made a free proposal generator that turns a rough project brief into a client-ready draft and pricing options. If you want more plug-and-play wording, I also made a $5 pack with 50 proposal templates and 10 client emails. Try the free tool first: [your QuoteCraft link]
+Freelancers: I made a free proposal generator that turns a rough project brief into a client-ready draft and pricing options. If you want more plug-and-play wording, I also made a $10 pack with 50 proposal templates and 10 client emails. Try the free tool first: [your QuoteCraft link]
 
