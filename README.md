@@ -6,7 +6,7 @@ A zero-dependency, browser-only proposal generator for freelancers. It is design
 
 1. Create the included **Freelance Proposal Starter Pack** as a $10 Gumroad digital product. Ready-to-paste listing copy and the downloadable pack are in [`product/`](product/).
 2. Copy its product URL.
-3. Open the deployed site, select **Set checkout link** in the footer, and paste the URL. The setting is kept in that browser. For a permanent public link, replace `https://gumroad.com` in `index.html` with your product URL before deploying.
+3. The QuoteCraft `$10 Starter Pack` button is permanently configured in `index.html` with the Gumroad checkout URL: `https://cloudkeeper83.gumroad.com/l/freelance-proposal-starter-pack`. The footer **Set checkout link** control may still override the link in the current browser.
 4. Share the tool in freelancer communities, LinkedIn posts, and short-form tutorials. The free generator gets attention; the template pack or service is what earns.
 
 ## Deploy for free
