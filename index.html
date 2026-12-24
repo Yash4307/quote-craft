@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Create a polished freelance proposal and pricing in minutes." />
+  <title>QuoteCraft — freelance proposals that close</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top" class="brand"><span class="brand-mark">↗</span> QuoteCraft</a>
+    <nav><a href="#how-it-works">How it works</a><a href="#generator">Generator</a></nav>
+    <a class="header-cta" href="#generator">Create a proposal</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">FOR INDEPENDENT FREELANCERS</p>
+        <h1>Turn a messy brief into a proposal clients can say <em>yes</em> to.</h1>
+        <p class="hero-text">Build a clear scope, confident price options, and a ready-to-send email in under five minutes. No account. No AI subscription.</p>
+        <a href="#generator" class="button primary">Make my proposal <span>→</span></a>
+        <p class="microcopy">Free forever · Works in your browser · Your details stay on your device</p>
+      </div>
+      <div class="hero-card tilt">
+        <div class="doc-top"><span></span><span></span><span></span></div>
+        <p class="doc-label">PROJECT PROPOSAL</p>
+        <h3>Website refresh<br>for <span>Acme Studio</span></h3>
+        <div class="doc-line long"></div><div class="doc-line"></div>
+        <div class="price-row"><span>Recommended investment</span><strong>$2,400</strong></div>
+        <div class="accept">✓ Ready to approve</div>
+      </div>
+    </section>
+
+    <section class="trust"><span>Less admin. More paid work.</span><span>•</span><span>Write sharper proposals.</span><span>•</span><span>Price with confidence.</span></section>
+
+    <section class="generator-section" id="generator">
+      <div class="section-intro">
+        <p class="eyebrow">THE PROPOSAL BUILDER</p>
+        <h2>Tell us the essentials.</h2>
+        <p>We’ll shape them into a useful first draft you can make your own.</p>
+      </div>
+      <div class="builder">
+        <form id="proposal-form" class="form-card">
+          <label>Your name or studio<input id="freelancer" required placeholder="e.g. Jordan Lee Studio" maxlength="70" /></label>
+          <label>Client name<input id="client" required placeholder="e.g. Acme Studio" maxlength="70" /></label>
+          <div class="field-row">
+            <label>What are you creating?<select id="service"><option value="website">Website / landing page</option><option value="branding">Brand identity</option><option value="content">Content / copywriting</option><option value="social">Social media package</option><option value="design">Design project</option><option value="consulting">Strategy / consulting</option></select></label>
+            <label>Currency<select id="currency"><option value="USD">USD ($)</option><option value="INR">INR (₹)</option><option value="GBP">GBP (£)</option><option value="EUR">EUR (€)</option></select></label>
+          </div>
+          <label>Project goal<textarea id="goal" required placeholder="e.g. Launch a polished site that turns visitors into discovery calls." maxlength="350"></textarea></label>
+          <div class="field-row">
+            <label>Your base price<input id="price" required inputmode="decimal" type="number" min="1" placeholder="e.g. 1200" /></label>
+            <label>Timeline (weeks)<input id="timeline" required inputmode="numeric" type="number" min="1" max="52" value="3" /></label>
+          </div>
+          <button class="button primary full" type="submit">Generate my proposal <span>→</span></button>
+        </form>
+        <aside class="output-card" id="output" aria-live="polite">
+          <div class="empty-state"><span class="spark">✦</span><h3>Your proposal will appear here.</h3><p>Fill in the short form, then copy or download your draft.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="how" id="how-it-works">
+      <div><p class="eyebrow">DESIGNED TO BE USED</p><h2>Good proposals make buying easy.</h2></div>
+      <div class="steps"><article><b>01</b><h3>Start with clarity</h3><p>Turn a vague request into a concrete goal and deliverables.</p></article><article><b>02</b><h3>Anchor your value</h3><p>Give clients three clear ways to work with you—not one price to haggle over.</p></article><article><b>03</b><h3>Send it today</h3><p>Copy the proposal and accompanying email, then personalize the details.</p></article></div>
+    </section>
+
+    <section class="upgrade">
+      <div><p class="eyebrow">MAKE THIS YOUR PRODUCT</p><h2>Sell the next step.</h2><p>QuoteCraft is free to use. Offer your clients a paid template pack, audit, or full-service implementation from the call-to-action below.</p></div>
+      <a id="upgrade-link" class="button light" href="https://gumroad.com" target="_blank" rel="noopener">Get the Pro template pack <span>→</span></a>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">↗</span> QuoteCraft</a><span>Built to help independent work pay.</span><button id="settings" class="text-button">Set checkout link</button></footer>
+
+  <dialog id="settings-dialog"><form method="dialog"><button class="close" value="cancel" aria-label="Close">×</button><p class="eyebrow">MONETIZATION SETUP</p><h2>Your sales link</h2><p>Paste your Gumroad, Lemon Squeezy, or Stripe Payment Link. It powers the “Pro template pack” button.</p><label>Checkout URL<input id="checkout-url" type="url" placeholder="https://gumroad.com/l/your-product" /></label><div class="dialog-actions"><button value="cancel" class="button ghost">Cancel</button><button id="save-settings" value="default" class="button primary">Save link</button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
