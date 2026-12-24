@@ -23,7 +23,3 @@ function generate(e) {
 }
 function copyText(text, label, button) { navigator.clipboard.writeText(text).then(() => { const original = button.textContent; button.textContent = '✓ ' + label; setTimeout(() => button.textContent = original, 1600); }); }
 $('proposal-form').addEventListener('submit', generate);
-const dialog = $('settings-dialog');
-$('settings').onclick = () => { $('checkout-url').value = localStorage.getItem('quotecraft-checkout') || ''; dialog.showModal(); };
-$('save-settings').onclick = () => { const url = $('checkout-url').value.trim(); if (url && /^https:\/\//.test(url)) { localStorage.setItem('quotecraft-checkout', url); $('upgrade-link').href = url; } };
-const saved = localStorage.getItem('quotecraft-checkout'); if (saved) $('upgrade-link').href = saved;
